@@ -1,4 +1,3 @@
-<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
 <title>King Rush</title>
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;700&display=swap">
@@ -101,12 +100,28 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block
 }
 .menu-top { display: flex; flex-direction: column; align-items: center; gap: 2.2cqw; padding: 7cqw 6cqw 0; text-align: center; }
 .menu-top h1 { color: #fff; text-shadow: 0 2px 10px rgba(0, 0, 0, 0.4); }
+.season { margin-top: -0.6cqw; padding: 1.2cqw 4.2cqw; border-radius: 99px; background: linear-gradient(180deg, #ffd54a, #f2a91c); color: #3a2300; font: 800 3.6cqw/1 var(--font-body); letter-spacing: 0.16em; text-transform: uppercase; box-shadow: 0 2px 0 #b97a0c, 0 4px 12px rgba(0, 0, 0, 0.3); }
 .menu-stats { display: flex; gap: 2.4cqw; }
 .menu-mid { flex: 1; min-height: 0; display: flex; flex-direction: column; align-items: center; padding: 4cqw 7cqw 3cqw; overflow-y: auto; overscroll-behavior: contain; }
 .panel { width: 100%; display: flex; flex-direction: column; align-items: center; gap: 3.4cqw; text-align: center; }
 .panel .keys { background: rgba(9, 24, 17, 0.55); border-radius: 3cqw; padding: 2.4cqw 3.4cqw; }
 .btn.big { font-size: 6.4cqw; padding: 4.2cqw 12cqw; border-radius: 4cqw; box-shadow: 0 1.6cqw 0 var(--gold-d); }
 .panel.soon { background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 5cqw; padding: 5cqw; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); }
+.gift-fab { position: absolute; right: 4cqw; bottom: calc(23cqw + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; align-items: center; gap: 0.8cqw; background: var(--panel); border: 1px solid rgba(255, 255, 255, 0.22); border-radius: 4cqw; padding: 1.8cqw 3cqw; color: #fff; font: 700 3cqw/1 var(--font-body); cursor: pointer; backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px); box-shadow: 0 1cqw 3cqw rgba(0, 0, 0, 0.3); }
+.mail-fab { right: auto; left: 4cqw; }
+.menu.mailing .menu-top { display: none; }
+.menu.mailing .menu-mid { padding-top: 3cqw; padding-bottom: 2cqw; justify-content: flex-start; }
+#panel-mail { gap: 2cqw; }
+.mail-fab svg { width: 10cqw; height: 10cqw; fill: #fff; stroke: #c9892a; stroke-width: 1.6; stroke-linejoin: round; stroke-linecap: round; display: block; }
+.mail-img { width: auto; max-width: 100%; height: auto; max-height: calc(100vh - 175px); max-height: calc(100dvh - 175px); display: block; border-radius: 4cqw; box-shadow: 0 1cqw 4cqw rgba(0, 0, 0, 0.4); }
+.gift-fab img { width: 10cqw; height: 10cqw; object-fit: contain; display: block; }
+.gift-fab b { position: absolute; top: -1.6cqw; right: -1.6cqw; background: #e63946; color: #fff; border-radius: 99px; padding: 0.8cqw 1.6cqw; font: 800 2.6cqw/1 var(--font-body); }
+.gbar { width: 100%; height: 3.6cqw; border-radius: 99px; background: rgba(255, 255, 255, 0.16); overflow: hidden; }
+.gbar i { display: block; height: 100%; width: 0; border-radius: 99px; background: linear-gradient(90deg, #35c24a, #ffd54a); transition: width 0.4s; }
+.gcard { width: 100%; background: rgba(9, 24, 17, 0.88); border: 1px solid rgba(255, 255, 255, 0.12); border-radius: 5cqw; padding: 4cqw; display: flex; flex-direction: column; align-items: center; gap: 2.6cqw; }
+.gcard img.gchar { width: 30cqw; height: auto; display: block; }
+.gcard.locked img.gchar { filter: brightness(0) opacity(0.55); }
+.back-btn { align-self: flex-start; background: transparent; border: 1px solid rgba(255, 255, 255, 0.3); color: #fff; border-radius: 99px; padding: 1.6cqw 4cqw; font: 700 3.4cqw/1 var(--font-body); cursor: pointer; }
 .tabbar {
   display: flex; gap: 1cqw; justify-content: center;
   padding: 2cqw 2cqw calc(2cqw + env(safe-area-inset-bottom, 0px));
@@ -143,6 +158,17 @@ canvas { position: absolute; inset: 0; width: 100%; height: 100%; display: block
   padding: 2.4cqw 5cqw; font: 700 4cqw/1.2 var(--font-display); text-align: center;
   box-shadow: 0 2cqw 6cqw rgba(0, 0, 0, 0.35); pointer-events: none; max-width: 90%; z-index: 5;
 }
+/* Choix de la map */
+.maps { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3cqw; }
+.map-btn {
+  min-width: 0; border-radius: 4cqw; padding: 3cqw 2cqw; cursor: pointer; color: var(--text, #fff);
+  background: var(--panel); border: 2px solid rgba(255, 255, 255, 0.12); font: 700 3.8cqw/1.15 var(--font-display);
+  display: flex; flex-direction: column; align-items: center; gap: 1.6cqw;
+}
+.map-btn i { display: block; width: 100%; height: 11cqw; border-radius: 2.4cqw; }
+.map-btn[aria-pressed="true"] { border-color: var(--gold); }
+.map-btn.paysan i { background: linear-gradient(#8fd0f5 0 45%, #5aa84a 45% 70%, #b98a55 70%); }
+.map-btn.noel i { background: linear-gradient(#2f86f2 0 45%, #f1f2ff 45% 70%, #b98a55 70%); }
 /* Vestiaire : 2 skins par ligne */
 .wardrobe { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 3cqw; }
 .skin {
@@ -226,6 +252,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       <div class="menu-top">
         <span class="tag">Course infinie</span>
         <h1>King Rush</h1>
+        <span class="season">Saison 1</span>
         <div class="menu-stats">
           <div class="pill"><small>Record</small><span id="mBest">0</span><small>m</small></div>
           <div class="pill"><i class="coin-ico"></i><span id="mBank">0</span></div>
@@ -233,6 +260,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       </div>
       <div class="menu-mid" id="tabPanel">
         <section class="panel" id="panel-home">
+          <!-- Sélecteur de map retiré (map Noël gardée dans le code, désactivée) -->
           <button class="btn big" id="playBtn" type="button">Commencer</button>
           <p class="keys">Glisse le doigt vers la gauche ou la droite pour changer de voie, vers le haut pour sauter, vers le bas pour glisser. Au clavier, utilise les flèches.</p>
         </section>
@@ -249,7 +277,18 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
         <section class="panel" id="panel-chars" hidden>
           <div class="wardrobe" id="charGrid"></div>
         </section>
+        <section class="panel" id="panel-mail" hidden>
+          <button class="back-btn" id="mailBack" type="button">← Retour</button>
+          <img class="mail-img" src="courrier.jpg" alt="Message de décembre">
+        </section>
+        <section class="panel" id="panel-gifts" hidden>
+          <button class="back-btn" id="giftBack" type="button">← Retour</button>
+          <h2>Cadeau</h2>
+          <div id="giftBox" style="width:100%;display:flex;flex-direction:column;gap:3cqw;align-items:center"></div>
+        </section>
       </div>
+      <button class="gift-fab" id="giftFab" type="button" aria-label="Cadeau"><img src="gift.png" alt=""><span>Cadeau</span><b id="giftFabN">0</b></button>
+      <button class="gift-fab mail-fab" id="mailFab" type="button" aria-label="Courrier"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="2.2"/><path d="M3 7l9 6.5L21 7" fill="none"/></svg><span>Courrier</span><b id="mailFabN">1</b></button>
       <nav class="tabbar" id="tabbar" aria-label="Menu principal"></nav>
     </div>
 
@@ -300,6 +339,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     BIG_COIN_VALUE: 10,
     MEGA_COIN_CHANCE: 0.06, // énorme pièce à 35 (environ une tous les 1 km)
     MEGA_COIN_VALUE: 35,
+    GIFT_EVERY: 10,         // un cadeau toutes les 10 s : 75 % = 25 pièces, 24 % = 100, 1 % = 500
     LEGEND_EVERY: 10,       // toutes les 10 s de jeu (compteur caché)...
     LEGEND_CHANCE: 0.035,   // ...3,5 % de chance de voir apparaître la pièce légendaire
     LEGEND_VALUE: 150,
@@ -342,9 +382,9 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     GIFT_COUNT: 100         // nombre de pièces gigantesques du cadeau unique
   };
   var OBST = {
-    barrier: { w: 0.62, d: 0.55, bottom: 0,   top: 0.62, weight: 0.4, tip: 'Trop bas ! Il fallait sauter par-dessus la barrière.' },
-    rock:    { w: 0.66, d: 0.55, bottom: 0,   top: 1.5,  weight: 0.3, tips: ['Bah non, tu peux pas résister face au rocher.', 'Je t\'ai dit quoi, mon gars ? Les rochers font mal.'] },
-    gate:    { w: 0.62, d: 0.45, bottom: 1.1, top: 1.5,  weight: 0.3, tip: 'Trop haut ! Il fallait glisser sous la poutre.' }
+    barrier: { w: 0.62, d: 0.55, bottom: 0,   top: 0.62, weight: 0.4, tips: ['Non là t\'abuses, t\'es vraiment nul.', 'Bahah comment t\'es mort, ahah !', 'Non dommage, encore une ?', 'Bzz bzz, je bug, je peux pas te vanner.', 'J\'espère que tu vas t\'améliorer, parce que là...', 'Bon, abonne-toi à ma chaîne quand même.'] },
+    rock:    { w: 0.66, d: 0.55, bottom: 0,   top: 1.5,  weight: 0.3, tips: ['Bah non, tu peux pas résister face au rocher.', 'Je t\'ai dit quoi, mon gars ? Les rochers font mal.', 'Achète-toi un avenir.', 'Le fer, c\'est meilleur que l\'or dans Minecraft.', 'Le rocher s\'appelle Pierre ?', 'Un dernier clash ?', 'BAAAM, DANS LE CRÂNE !'] },
+    gate:    { w: 0.62, d: 0.45, bottom: 1.1, top: 1.5,  weight: 0.3, tips: ['Tu sais, tu peux déplacer ton perso ?', 'Dans la tête, et il meurt.', 'J\'ai le rire facile, mais là...', 'NON MAIS C\'EST TROP LÀ, OOH !', 'N\'oublie pas le code créateur... ah bah non.', 'C\'est pour ça que t\'as pas le jeton.', 'Non maman, encore un dernier clash pour le joueur.', 'Bois de l\'eau.', 'AAARGH, PAR PITIÉ, SOIS MEILLEUR !'] }
   };
   /* Personnage : photo de dos en pleine course ; l'image retournée donne l'autre pas. */
   var SKINS = [
@@ -362,9 +402,18 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   /* Skins vendus dans la Boutique : il faut posséder le personnage ('of') pour les acheter, ils vont ensuite dans le Vestiaire. */
   var SHOP_SKINS = [
     { id: 'molecarl-gluant', name: 'Molecarl gluant', of: 'molecarl', src: 'gluant-back.png', preview: 'gluant-front.png', w: 216, h: 440, price: 800 },
-    { id: 'hana-hivernal', name: 'Hana hivernal', of: 'hana', src: 'hivernal-back.png', preview: 'hivernal-front.png', w: 240, h: 440, price: 1500 }
+    { id: 'hana-hivernal', name: 'Hana hivernal', of: 'hana', src: 'hivernal-back.png', preview: 'hivernal-front.png', w: 240, h: 440, price: 1500 },
+    { id: 'molecarl-noel', name: 'Molecarl Noël', of: 'molecarl', src: 'noel-molecarl-back.png', preview: 'noel-molecarl-front.png', w: 301, h: 440, price: 1500 },
+    { id: 'ironlight-noel', name: 'Iron Light Noël', of: 'ironlight', src: 'noel-ironlight-back.png', preview: 'noel-ironlight-front.png', w: 346, h: 440, price: 1500 },
+    { id: 'fozi-noel', name: 'Fozi Noël', of: 'fozi', src: 'noel-fozi-back.png', preview: 'noel-fozi-front.png', w: 271, h: 440, price: 2000 }
   ];
-  function skinById(id) { return SKINS.concat(CHARS, SHOP_SKINS).filter(function (k) { return k.id === id; })[0] || SKINS[0]; }
+  /* Personnages à débloquer en ramassant des cadeaux (onglet Cadeau) */
+  var GIFT_TAB_ON = false;   /* onglet Cadeau + Loy Grinch : désactivé, mettre true pour le remettre */
+  var GIFT_GOAL = 100;
+  var GIFT_CHARS = [
+    { id: 'loygrinch', name: 'Loy Grinch', src: 'loygrinch-back.png', preview: 'loygrinch-front.png', w: 242, h: 435, gifts: GIFT_GOAL }
+  ];
+  function skinById(id) { return SKINS.concat(CHARS, GIFT_CHARS, SHOP_SKINS).filter(function (k) { return k.id === id; })[0] || SKINS[0]; }
 
   /* ---------- Géométrie de la scène ---------- */
   /* La largeur logique est fixe ; la hauteur s'adapte à l'écran (voir fit). */
@@ -389,12 +438,12 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     { id: 'coins250', title: 'Ramasser 250 pièces', goal: 250, reward: 300, period: HOUR, cooldown: HOUR },
     { id: 'coins500', title: 'Ramasser 500 pièces', goal: 500, reward: 300, period: HOUR, cooldown: 3 * HOUR }
   ];
-  var save = { best: 0, bank: 0, skin: 'king', chars: [], skins: [], quests: {}, giantGift3: false };
+  var save = { best: 0, bank: 0, skin: 'king', chars: [], skins: [], quests: {}, giantGift3: false, map: 'noel', gifts: 0, mailSeen: false };
   try {
     var raw = localStorage.getItem(SAVE_KEY);
     if (raw) {
       var o = JSON.parse(raw); save.best = +o.best || 0; save.bank = +o.bank || 0; if (typeof o.skin === 'string') save.skin = o.skin;
-      save.giantGift3 = !!o.giantGift3;
+      save.mailSeen = !!o.mailSeen; save.gifts = Math.max(0, Math.floor(+o.gifts || 0)); save.giantGift3 = !!o.giantGift3; save.map = 'noel'; /* map fixe : Noël (Paysan gardée dans le code) */
       if (Array.isArray(o.skins)) save.skins = o.skins.filter(function (x) { return typeof x === 'string'; });
       if (Array.isArray(o.chars)) save.chars = o.chars.filter(function (x) { return typeof x === 'string'; });
       var oq = o.quests || (o.quest ? { coins250: o.quest } : {});
@@ -408,7 +457,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   function persist() { try { localStorage.setItem(SAVE_KEY, JSON.stringify(save)); } catch (e) {} }
 
   /* ---------- Image du personnage ---------- */
-  if (CHARS.some(function (c) { return c.id === save.skin; }) && save.chars.indexOf(save.skin) < 0) save.skin = 'king';
+  if (CHARS.concat(GIFT_CHARS).some(function (c) { return c.id === save.skin; }) && save.chars.indexOf(save.skin) < 0) save.skin = 'king';
   if (SHOP_SKINS.some(function (c) { return c.id === save.skin; }) && save.skins.indexOf(save.skin) < 0) save.skin = 'king';
   var skin = skinById(save.skin), img = null, imgReady = false;
   function loadSkin(k) {
@@ -433,7 +482,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   var dist = 0, speed = 6, time = 0, coins = 0, extra = 0, boostT = 0, boostSpawnT = 0, coin2T = 0, coin2SpawnT = 0, rewardNext = 0, msNext = 0, bravoT = 0, luck = false, meterLuck = false, meterLast = 0;
   var lane = 1, px = 0, jy = 0, vy = 0, slideT = 0, queuedSlide = false, runPhase = 0;
   var deathT = 0, deathType = '', overShown = false, newRecord = false;
-  var objs = [], sparks = [], floaters = [], nextSpawn = 0, legendT = 0, giantT = 0;
+  var objs = [], sparks = [], floaters = [], nextSpawn = 0, legendT = 0, giantT = 0, giftT = 0;
   var scale = 1, dpr = 1;
 
   function speedAt(d) { return Math.min(CFG.MAX_SPEED, CFG.START_SPEED + d * CFG.ACCEL); }
@@ -496,7 +545,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     dist = 0; speed = CFG.START_SPEED; coins = 0; extra = 0; boostT = 0; boostSpawnT = 0; coin2T = 0; coin2SpawnT = 0; rewardNext = 0; msNext = 0; bravoT = 0; luck = false; meterLuck = false; meterLast = 0; bravoEl.hidden = true;
     lane = 1; px = 0; jy = 0; vy = 0; slideT = 0; queuedSlide = false;
     objs.length = 0; sparks.length = 0; floaters.length = 0;
-    nextSpawn = CFG.FIRST_OBSTACLE; spawnUpTo(); legendT = 0; giantT = 0;
+    nextSpawn = CFG.FIRST_OBSTACLE; spawnUpTo(); legendT = 0; giantT = 0; giftT = 0;
     deathT = 0; overShown = false; newRecord = false;
     updateHud(true);
   }
@@ -540,7 +589,9 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       icon: '<path d="M8 4L3 7l2 4 3-1v10h8V10l3 1 2-4-5-3a4 4 0 0 1-8 0z"/>' },
     /* Les personnages s'achètent ici et ne vont jamais dans le vestiaire (réservé aux skins). */
     { id: 'chars', label: 'Personnages', panel: 'panel-chars',
-      icon: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>' }
+      icon: '<circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/>' },
+    { id: 'mail', label: 'Courrier', panel: 'panel-mail', nobar: true, icon: '' },
+    { id: 'gifts', label: 'Cadeau', panel: 'panel-gifts', nobar: true, icon: '' },
     /* Pour ajouter un onglet : une ligne ici + une <section id="panel-..."> dans le menu */
   ];
   var tabbar = $('tabbar'), curTab = 'home';
@@ -554,14 +605,36 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     if (t.id === 'shop') renderShop();
     if (t.id === 'wardrobe') renderWardrobe();
     if (t.id === 'chars') renderChars();
+    if (t.id === 'gifts') renderGifts();
+    show($('giftFab'), GIFT_TAB_ON && t.id === 'home'); $('giftFabN').textContent = save.gifts;
+    $('menu').classList.toggle('mailing', t.id === 'mail');
+    show($('mailFab'), t.id === 'home'); show($('mailFabN'), !save.mailSeen);
+    if (t.id === 'mail' && !save.mailSeen) { save.mailSeen = true; persist(); }
   }
+  var MAPS = [{ id: 'paysan', name: 'Paysan' }, { id: 'noel', name: 'Noël' }];
+  function renderMaps() {
+    var box = $('maps'); if (!box) return; box.textContent = '';
+    MAPS.forEach(function (m) {
+      var b = document.createElement('button'); b.type = 'button'; b.className = 'map-btn ' + m.id;
+      b.setAttribute('aria-pressed', save.map === m.id ? 'true' : 'false');
+      b.innerHTML = '<i></i><span>' + m.name + '</span>';
+      b.addEventListener('click', function () { save.map = m.id; persist(); if (typeof makeGradients === 'function') makeGradients(); renderMaps(); });
+      box.appendChild(b);
+    });
+  }
+  /* renderMaps(); — désactivé */
   TABS.forEach(function (t) {
+    if (t.nobar) return;
     var b = document.createElement('button');
     b.type = 'button'; b.className = 'tab'; b.setAttribute('data-tab', t.id); b.setAttribute('role', 'tab');
     b.innerHTML = '<svg viewBox="0 0 24 24" aria-hidden="true">' + t.icon + '</svg><span>' + t.label + '</span>';
     b.addEventListener('click', function () { selectTab(t.id); });
     tabbar.appendChild(b);
   });
+  $('giftFab').addEventListener('click', function () { if (GIFT_TAB_ON) selectTab('gifts'); });
+  $('mailFab').addEventListener('click', function () { selectTab('mail'); });
+  $('mailBack').addEventListener('click', function () { selectTab('home'); });
+  $('giftBack').addEventListener('click', function () { selectTab('home'); });
   selectTab('home');
 
   /* ---------- Vestiaire ---------- */
@@ -613,6 +686,39 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       info.appendChild(btn);
       card.appendChild(im); card.appendChild(info); box.appendChild(card);
     });
+  }
+  function renderGifts() {
+    var box = $('giftBox'); box.textContent = '';
+    var n = Math.min(save.gifts, GIFT_GOAL);
+    GIFT_CHARS.forEach(function (k) {
+      var owned = save.chars.indexOf(k.id) >= 0, on = owned && save.skin === k.id;
+      var cnt = document.createElement('p'); cnt.className = 'sub'; cnt.style.textAlign = 'center'; cnt.style.color = '#fff'; cnt.style.fontWeight = '700'; cnt.style.textShadow = '0 1px 6px rgba(0,0,0,0.7)';
+      cnt.textContent = 'Cadeaux ramassés : ' + save.gifts + ' (objectif : ' + k.gifts + ')';
+      var bar = document.createElement('div'); bar.className = 'gbar'; var fill = document.createElement('i'); fill.style.width = Math.min(100, save.gifts / k.gifts * 100) + '%'; bar.appendChild(fill);
+      var card = document.createElement('div'); card.className = 'gcard' + (owned ? '' : ' locked');
+      var im = document.createElement('img'); im.className = 'gchar'; im.src = k.preview; im.alt = k.name;
+      var nm = document.createElement('span'); nm.className = 'skin-name'; nm.style.fontSize = '5cqw'; nm.textContent = k.name;
+      var st = document.createElement('p'); st.className = 'sub'; st.style.textAlign = 'center'; st.style.color = '#e8efe9';
+      st.textContent = owned ? 'Débloqué !' : '🔒 Ramasse ' + k.gifts + ' cadeaux (ceux qui donnent des pièces) pour le débloquer. Il t\'en reste ' + Math.max(0, k.gifts - save.gifts) + '.';
+      card.appendChild(im); card.appendChild(nm); card.appendChild(st);
+      if (owned) {
+        var btn = document.createElement('button'); btn.type = 'button'; btn.className = 'equip'; btn.textContent = on ? 'Équipé' : 'Équiper'; btn.disabled = on;
+        btn.addEventListener('click', function () { save.skin = k.id; persist(); loadSkin(k); renderGifts(); });
+        card.appendChild(btn);
+      }
+      box.appendChild(cnt); box.appendChild(bar); box.appendChild(card);
+    });
+  }
+  function giftCollected() {
+    if (!GIFT_TAB_ON) return;
+    save.gifts++;
+    GIFT_CHARS.forEach(function (k) {
+      if (save.gifts >= k.gifts && save.chars.indexOf(k.id) < 0) {
+        save.chars.push(k.id);
+        bravoT = CFG.REWARD_MSG_TIME; bravoEl.textContent = k.name + ' débloqué !'; bravoEl.hidden = false;
+      }
+    });
+    persist();
   }
   function renderChars() {
     var box = $('charGrid');
@@ -837,6 +943,11 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
         giantT -= CFG.GIANT_EVERY;
         if (luck || Math.random() < CFG.GIANT_CHANCE) objs.push({ type: 'coin', big: true, giant: true, wz: dist + CFG.SPAWN_AHEAD - 5, lane: Math.floor(Math.random() * 3), h: 1.0 });
       }
+      giftT += dt;
+      while (giftT >= CFG.GIFT_EVERY) {
+        giftT -= CFG.GIFT_EVERY;
+        objs.push({ type: 'coin', gift: true, wz: dist + CFG.SPAWN_AHEAD - 7, lane: Math.floor(Math.random() * 3), h: 1.0 });
+      }
       legendT += dt;
       while (legendT >= CFG.LEGEND_EVERY) {
         legendT -= CFG.LEGEND_EVERY;
@@ -863,6 +974,16 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
             for (var rb = 0; rb < 4; rb++) burst(CX + (o.lane - 1) * U, FEET - o.h * U);
             floaters.push({ x: CX + (o.lane - 1) * U, y: FEET - o.h * U, t: 0.9, txt: '+' + o.rv });
             bravoT = CFG.REWARD_MSG_TIME; bravoEl.textContent = o.rm; bravoEl.hidden = false;
+            coinPill.classList.remove('bump'); void coinPill.offsetWidth; coinPill.classList.add('bump');
+            objs.splice(i, 1); continue;
+          }
+          if (o.gift) {
+            var gr = Math.random(), gv = gr < 0.75 ? 25 : (gr < 0.99 ? 100 : 500);
+            if (coin2T > 0) gv *= CFG.COIN2_MULT;
+            coins += gv; questAdd(gv); giftCollected();
+            for (var gb = 0; gb < (gv >= 500 ? 8 : 4); gb++) burst(CX + (o.lane - 1) * U, FEET - o.h * U);
+            floaters.push({ x: CX + (o.lane - 1) * U, y: FEET - o.h * U, t: 0.9, txt: '🎁 +' + gv });
+            if (gv >= 500) { bravoT = CFG.REWARD_MSG_TIME; bravoEl.textContent = 'JACKPOT ! +' + gv; bravoEl.hidden = false; }
             coinPill.classList.remove('bump'); void coinPill.offsetWidth; coinPill.classList.add('bump');
             objs.splice(i, 1); continue;
           }
@@ -911,20 +1032,24 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
 
   /* ---------- Dessin : ciel, montagnes, sol ---------- */
   var clouds = [{ x: 40, y: 62, s: 1 }, { x: 230, y: 40, s: 0.8 }, { x: 370, y: 100, s: 1.2 }, { x: 140, y: 122, s: 0.7 }];
+  function isNoel() { return save.map === 'noel'; }
   var skyG, hazeG, sunG;
   function makeGradients() {
     skyG = ctx.createLinearGradient(0, 0, 0, HZ);
-    skyG.addColorStop(0, '#4fb2ee'); skyG.addColorStop(0.6, '#9bd6f6'); skyG.addColorStop(1, '#e2f4fd');
+    if (isNoel()) { skyG.addColorStop(0, '#1d66ee'); skyG.addColorStop(0.55, '#3f9df6'); skyG.addColorStop(1, '#c4e5fc'); }
+    else { skyG.addColorStop(0, '#4fb2ee'); skyG.addColorStop(0.6, '#9bd6f6'); skyG.addColorStop(1, '#e2f4fd'); }
+    var hz = isNoel() ? '212,232,255' : '226,244,253';
     hazeG = ctx.createLinearGradient(0, HZ, 0, HZ + 110);
-    hazeG.addColorStop(0, 'rgba(226,244,253,0.85)'); hazeG.addColorStop(1, 'rgba(226,244,253,0)');
+    hazeG.addColorStop(0, 'rgba(' + hz + ',0.85)'); hazeG.addColorStop(1, 'rgba(' + hz + ',0)');
     sunG = ctx.createRadialGradient(W - 84, 80, 4, W - 84, 80, 48);
     sunG.addColorStop(0, 'rgba(255,250,220,1)'); sunG.addColorStop(0.35, 'rgba(255,244,190,0.9)'); sunG.addColorStop(1, 'rgba(255,244,190,0)');
   }
   function drawSky() {
     ctx.fillStyle = skyG; ctx.fillRect(0, 0, W, HZ + 2);
-    ctx.fillStyle = sunG; ctx.fillRect(W - 144, 20, 120, 120);
-    ctx.fillStyle = 'rgba(255,255,255,0.92)';
+    if (!isNoel()) { ctx.fillStyle = sunG; ctx.fillRect(W - 144, 20, 120, 120); }
+    var NC = isNoel();
     for (var i = 0; i < clouds.length; i++) {
+      ctx.fillStyle = NC ? 'rgba(244,244,255,0.97)' : 'rgba(255,255,255,0.92)';
       var c = clouds[i], span = W + 180;
       var x = ((c.x - dist * 0.04 - time * 4) % span + span) % span - 90;
       var s = c.s;
@@ -934,6 +1059,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       ctx.ellipse(x + 22 * s, c.y + 3 * s, 24 * s, 9 * s, 0, 0, 6.283);
       ctx.ellipse(x + 4 * s, c.y - 8 * s, 20 * s, 10 * s, 0, 0, 6.283);
       ctx.fill();
+      if (NC) { ctx.fillStyle = 'rgba(170,180,240,0.35)'; ctx.beginPath(); ctx.ellipse(x, c.y + 8 * s, 40 * s, 4 * s, 0, 0, 6.283); ctx.fill(); }
     }
   }
   function ridge(off, fa, pa, fb, pb, amp) {
@@ -946,18 +1072,18 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     ctx.lineTo(W + 10, HZ + 3); ctx.closePath();
   }
   function drawMountains() {
-    var m = clamp((Math.sin(dist / 650 + 0.6) + 0.25) * 1.7, 0, 1);
+    var noel = isNoel(), m = noel ? 1 : clamp((Math.sin(dist / 650 + 0.6) + 0.25) * 1.7, 0, 1);
     if (m <= 0.01) return;
     ctx.save(); ctx.globalAlpha = m;
     var off = dist * 0.12;
     var A1 = 125 * VS, A2 = 72 * VS;
     ridge(off, 0.012, 1, 0.031, 2, A1);
-    ctx.fillStyle = '#8db2d6'; ctx.fill();
+    ctx.fillStyle = noel ? '#8fb0e8' : '#8db2d6'; ctx.fill();
     ctx.save(); ctx.beginPath(); ctx.rect(0, 0, W, HZ - 0.73 * A1); ctx.clip();
-    ridge(off, 0.012, 1, 0.031, 2, A1); ctx.fillStyle = '#f2f8fc'; ctx.fill();
+    ridge(off, 0.012, 1, 0.031, 2, A1); ctx.fillStyle = noel ? '#ffffff' : '#f2f8fc'; ctx.fill();
     ctx.restore();
     ridge(off * 1.6 + 90, 0.017, 2.2, 0.043, 0.5, A2);
-    ctx.fillStyle = '#6a9fb5'; ctx.fill();
+    ctx.fillStyle = noel ? '#dfe9ff' : '#6a9fb5'; ctx.fill();
     ctx.restore();
   }
 
@@ -968,16 +1094,28 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       var s = (y + 1.5 - HZ) / denom;
       if (s < 0.01) continue;
       var z = Z0 * (1 / s - 1), wz = z + dist, u = U * s;
-      ctx.fillStyle = (Math.floor(wz / 5) & 1) ? '#63b350' : '#5aa84a';
+      var NO = isNoel();
+      ctx.fillStyle = NO ? ((Math.floor(wz / 5) & 1) ? '#f3f4ff' : '#e6e9fb') : ((Math.floor(wz / 5) & 1) ? '#63b350' : '#5aa84a');
       ctx.fillRect(0, y, W, 3);
+      if (NO) {
+        var sh = Math.sin(wz * 0.17) * 0.5 + Math.sin(wz * 0.043 + 2) * 0.5;
+        ctx.fillStyle = sh > 0.35 ? '#dfe3fb' : (sh < -0.45 ? '#d3d9f6' : '#e9ecfd');
+        ctx.fillRect(0, y, W, 3);
+        var hf = BR * u;
+        ctx.fillStyle = 'rgba(120,140,220,0.22)';
+        ctx.fillRect(CX - hf - 0.9 * u, y, 0.9 * u, 3); ctx.fillRect(CX + hf, y, 0.9 * u, 3);
+        ctx.fillStyle = (Math.floor(wz / 4) & 1) ? '#fbfbff' : '#f4f5ff';
+        ctx.fillRect(CX - hf, y, hf * 2, 3);
+        continue;
+      }
       var rw = riverW(wz), inner = BR + 0.35;
       if (rw > 0.03) {
         var outer = inner + rw * 3.6;
-        ctx.fillStyle = '#d8c98f';
+        ctx.fillStyle = NO ? '#ffffff' : '#d8c98f';
         ctx.fillRect(CX - (outer + 0.3) * u, y, (outer + 0.3 - inner + 0.1) * u, 3);
         ctx.fillRect(CX + (inner - 0.1) * u, y, (outer + 0.3 - inner + 0.1) * u, 3);
         var band = Math.sin(wz * 0.9 + hash(Math.floor(wz * 0.3)) * 6);
-        ctx.fillStyle = band > 0.65 ? '#72c6ef' : '#46a7dc';
+        ctx.fillStyle = NO ? (band > 0.65 ? '#d5f1ff' : '#a9dcf5') : (band > 0.65 ? '#72c6ef' : '#46a7dc');
         ctx.fillRect(CX - outer * u, y, (outer - inner) * u, 3);
         ctx.fillRect(CX + inner * u, y, (outer - inner) * u, 3);
       }
@@ -1007,7 +1145,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   }
   function drawRails() {
     var far = proj(150), near = proj(-4);
-    ctx.fillStyle = '#8a5e33';
+    ctx.fillStyle = isNoel() ? '#c9681e' : '#8a5e33';
     for (var side = -1; side <= 1; side += 2) {
       for (var r = 0; r < 2; r++) {
         var hgt = r === 0 ? 0.95 : 0.55;
@@ -1015,13 +1153,68 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
              CX + side * BR * U * near.s, near.y - hgt * U * near.s, 0.1 * U * near.s);
       }
     }
+    if (isNoel()) {
+      ctx.fillStyle = '#ffffff';
+      for (side = -1; side <= 1; side += 2)
+        quad(CX + side * BR * U * far.s, far.y - 1.02 * U * far.s, 0.075 * U * far.s,
+             CX + side * BR * U * near.s, near.y - 1.02 * U * near.s, 0.075 * U * near.s);
+    }
   }
 
   /* ---------- Dessin : objets ---------- */
   function blob(x, y, r) { ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill(); }
   function tri(cx, by, hw, h) { ctx.beginPath(); ctx.moveTo(cx - hw, by); ctx.lineTo(cx, by - h); ctx.lineTo(cx + hw, by); ctx.closePath(); ctx.fill(); }
   var TREE_COLORS = [['#3e8f3c', '#58ad4a'], ['#4a9a3a', '#69b84f'], ['#2f7d46', '#46a05a']];
+  function drawSnowPine(sx, gy, u, t) {
+    var s = t.size * u;
+    ctx.fillStyle = 'rgba(40,60,120,0.16)';
+    ctx.beginPath(); ctx.ellipse(sx + 0.2 * s, gy, 1.0 * s, 0.22 * s, 0, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#6a482a'; ctx.fillRect(sx - 0.17 * s, gy - 0.9 * s, 0.34 * s, 0.9 * s);
+    var tiers = [[0.45, 1.15, 1.3], [1.2, 0.92, 1.3], [1.95, 0.68, 1.25]];
+    for (var i = 0; i < 3; i++) {
+      var T = tiers[i], by = gy - T[0] * s, hw = T[1] * s, h = T[2] * s;
+      ctx.fillStyle = t.col === 1 ? '#2d7a46' : '#2f6f3c'; tri(sx, by, hw, h);
+      ctx.fillStyle = '#3f8c52'; tri(sx - 0.1 * s, by, hw * 0.55, h * 0.9);
+      ctx.fillStyle = '#f4f6ff';
+      tri(sx, by - h * 0.42, hw * 0.62, h * 0.58);
+      ctx.beginPath(); ctx.ellipse(sx - hw * 0.35, by - h * 0.42, hw * 0.3, 0.12 * s, 0, 0, 6.283);
+      ctx.ellipse(sx + hw * 0.3, by - h * 0.42, hw * 0.34, 0.12 * s, 0, 0, 6.283); ctx.fill();
+    }
+    ctx.fillStyle = '#ffffff'; blob(sx, gy - 3.2 * s, 0.16 * s);
+  }
+  function drawCabin(sx, gy, u, t) {
+    var s = t.size * u, w = 1.7 * s, wallH = 2.0 * s, roofH = 1.6 * s;
+    ctx.fillStyle = 'rgba(70,80,170,0.18)';
+    ctx.beginPath(); ctx.ellipse(sx + 0.3 * s, gy, 2.2 * s, 0.26 * s, 0, 0, 6.283); ctx.fill();
+    ctx.fillStyle = '#d4772a'; ctx.fillRect(sx - w, gy - wallH, 2 * w, wallH);
+    ctx.fillStyle = 'rgba(90,35,5,0.3)';
+    for (var i = 1; i < 6; i++) ctx.fillRect(sx - w, gy - wallH * i / 6, 2 * w, Math.max(1, 0.03 * s));
+    ctx.fillStyle = '#b3601f'; ctx.fillRect(sx - w, gy - wallH, 0.16 * s, wallH); ctx.fillRect(sx + w - 0.16 * s, gy - wallH, 0.16 * s, wallH);
+    var wx = sx - 1.25 * s, wy = gy - 1.55 * s, ws = 0.85 * s;
+    ctx.fillStyle = 'rgba(255,190,40,0.30)'; ctx.fillRect(wx - 0.28 * s, wy - 0.28 * s, ws + 0.56 * s, ws + 0.56 * s);
+    ctx.fillStyle = 'rgba(255,210,70,0.28)'; ctx.fillRect(wx - 0.14 * s, wy - 0.14 * s, ws + 0.28 * s, ws + 0.28 * s);
+    ctx.fillStyle = '#ffe55a'; ctx.fillRect(wx, wy, ws, ws);
+    ctx.fillStyle = '#ffd23a'; ctx.fillRect(wx + ws * 0.5, wy, ws * 0.5, ws * 0.5);
+    ctx.fillStyle = '#9a4d18'; ctx.fillRect(wx + ws * 0.46, wy, 0.09 * s, ws); ctx.fillRect(wx, wy + ws * 0.46, ws, 0.09 * s);
+    ctx.fillRect(wx - 0.06 * s, wy - 0.06 * s, ws + 0.12 * s, 0.07 * s); ctx.fillRect(wx - 0.06 * s, wy + ws, ws + 0.12 * s, 0.07 * s);
+    var dx = sx + 0.3 * s;
+    ctx.fillStyle = '#7a3f12'; ctx.fillRect(dx, gy - 1.3 * s, 0.7 * s, 1.3 * s);
+    ctx.fillStyle = '#ffe55a'; ctx.fillRect(dx + 0.12 * s, gy - 1.05 * s, 0.46 * s, 0.4 * s);
+    ctx.fillStyle = '#a84f14'; ctx.beginPath(); ctx.moveTo(sx - w - 0.3 * s, gy - wallH);
+    ctx.lineTo(sx, gy - wallH - roofH); ctx.lineTo(sx + w + 0.3 * s, gy - wallH); ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.moveTo(sx - w - 0.5 * s, gy - wallH + 0.18 * s);
+    ctx.lineTo(sx - 0.05 * s, gy - wallH - roofH - 0.18 * s); ctx.lineTo(sx + 0.05 * s, gy - wallH - roofH - 0.18 * s);
+    ctx.lineTo(sx + w + 0.5 * s, gy - wallH + 0.18 * s);
+    ctx.quadraticCurveTo(sx + w + 0.2 * s, gy - wallH + 0.34 * s, sx + w * 0.7, gy - wallH + 0.05 * s);
+    ctx.quadraticCurveTo(sx + w * 0.3, gy - wallH + 0.3 * s, sx, gy - wallH - roofH * 0.55);
+    ctx.quadraticCurveTo(sx - w * 0.3, gy - wallH + 0.3 * s, sx - w * 0.7, gy - wallH + 0.05 * s);
+    ctx.quadraticCurveTo(sx - w - 0.2 * s, gy - wallH + 0.34 * s, sx - w - 0.5 * s, gy - wallH + 0.18 * s);
+    ctx.closePath(); ctx.fill();
+    ctx.fillStyle = '#a84f14'; ctx.fillRect(sx + 0.7 * s, gy - wallH - roofH * 0.68, 0.34 * s, 0.6 * s);
+    ctx.fillStyle = '#ffffff'; ctx.fillRect(sx + 0.64 * s, gy - wallH - roofH * 0.68 - 0.12 * s, 0.46 * s, 0.16 * s);
+  }
   function drawTree(sx, gy, u, t) {
+    if (isNoel()) { drawSnowPine(sx, gy, u, t); return; }
     var s = t.size * u;
     ctx.fillStyle = 'rgba(0,0,0,0.16)';
     ctx.beginPath(); ctx.ellipse(sx, gy, 0.9 * s, 0.22 * s, 0, 0, 6.283); ctx.fill();
@@ -1039,8 +1232,10 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
     }
   }
   function drawPost(sx, gy, u) {
-    ctx.fillStyle = '#7a5530'; ctx.fillRect(sx - 0.09 * u, gy - 1.05 * u, 0.18 * u, 1.05 * u);
-    ctx.fillStyle = '#9a6c3c'; ctx.fillRect(sx - 0.12 * u, gy - 1.1 * u, 0.24 * u, 0.1 * u);
+    var N = isNoel();
+    ctx.fillStyle = N ? '#c9681e' : '#7a5530'; ctx.fillRect(sx - 0.09 * u, gy - 1.05 * u, 0.18 * u, 1.05 * u);
+    ctx.fillStyle = N ? '#e0832f' : '#9a6c3c'; ctx.fillRect(sx - 0.12 * u, gy - 1.1 * u, 0.24 * u, 0.1 * u);
+    if (N) { ctx.fillStyle = '#ffffff'; ctx.beginPath(); ctx.ellipse(sx, gy - 1.14 * u, 0.2 * u, 0.1 * u, 0, 0, 6.283); ctx.fill(); ctx.fillStyle = '#dfe4ff'; ctx.beginPath(); ctx.ellipse(sx, gy - 1.09 * u, 0.17 * u, 0.05 * u, 0, 0, 6.283); ctx.fill(); }
   }
   function shadow(sx, gy, u, w) {
     ctx.fillStyle = 'rgba(0,0,0,0.2)';
@@ -1116,7 +1311,16 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   var rwImg = new Image(), rwReady = false;
   rwImg.onload = function () { rwReady = true; };
   rwImg.src = 'reward.png';
+  var giftImg = new Image(), giftReady = false;
+  giftImg.onload = function () { giftReady = true; };
+  giftImg.src = 'gift.png';
   function drawCoin(sx, gy, u, o) {
+    if (o.gift) {                                                             /* cadeau mystère : 25 / 100 / 500 pièces */
+      var gy2 = gy - o.h * u - Math.sin(time * 4) * 0.08 * u, gh = 0.8 * u * (1 + 0.05 * Math.sin(time * 5)), gw = gh * 248 / 256;
+      if (giftReady) ctx.drawImage(giftImg, sx - gw, gy2 - gh, gw * 2, gh * 2);
+      else { ctx.fillStyle = '#e02020'; ctx.fillRect(sx - 0.4 * u, gy2 - 0.4 * u, 0.8 * u, 0.8 * u); }
+      return;
+    }
     if (o.reward) {                                                           /* pièce récompense des 10000 m */
       var ry = gy - o.h * u - Math.sin(time * 3) * 0.06 * u, rw = 1.25 * u * (1 + 0.04 * Math.sin(time * 4)), rh = rw * 338 / 420;
       if (rwReady) ctx.drawImage(rwImg, sx - rw, ry - rh, rw * 2, rh * 2);
@@ -1204,9 +1408,10 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
         if (hs < 0.22) continue;
         var wz = k * 6.5 + hash(k * 1.7 + side) * 3, z = wz - dist;
         if (z < -3 || z > 150) continue;
-        var off = BR + 1.6 + hash(k * 5.1 + side * 2.2) * 3.8, rw = riverW(wz);
+        var off = BR + 1.6 + hash(k * 5.1 + side * 2.2) * 3.8, rw = isNoel() ? 0 : riverW(wz);
         if (rw > 0.03) off = Math.max(off, BR + 0.35 + rw * 3.6 + 1.1 + hash(k * 9.1) * 1.2);
-        add(z, 0, side, off, treeFor(k, side));
+        if (isNoel() && hash(k * 8.3 + side * 3.1) > 0.62) add(z, 4, side, BR + 3.3 + hash(k * 6.7 + side) * 1.2, { size: 0.85 + hash(k * 6.1 + side) * 0.3 });
+        else add(z, 0, side, off, treeFor(k, side));
       }
     }
     var pMin = Math.floor((dist - 4) / 6), pMax = Math.ceil((dist + 150) / 6);
@@ -1228,12 +1433,23 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   function drawItem(it) {
     var p;
     if (it.t === 0) { p = proj(it.z); drawTree(CX + it.a * it.b * U * p.s, p.y, U * p.s, it.c); }
+    else if (it.t === 4) { p = proj(it.z); drawCabin(CX + it.a * it.b * U * p.s, p.y, U * p.s, it.c); }
     else if (it.t === 1) { p = proj(it.z); drawPost(CX + it.a * BR * U * p.s, p.y, U * p.s); }
     else if (it.t === 2) {
       var o = it.a; p = proj(it.z);
       var sx = CX + (o.lane - 1) * U * p.s, u = U * p.s;
       if (o.type === 'coin') drawCoin(sx, p.y, u, o); else DRAW[o.type](sx, p.y, u);
     } else drawPlayer();
+  }
+  function drawSnow() {
+    if (!isNoel()) return;
+    for (var i = 0; i < 60; i++) {
+      var x = ((hash(i * 1.3) * W + Math.sin(time * 0.9 + i) * 14) % W + W) % W;
+      var y = (hash(i * 2.1) * H + time * (26 + hash(i * 0.7) * 44)) % H;
+      var r = 1.2 + hash(i * 3.3) * 2.6;
+      ctx.fillStyle = 'rgba(255,255,255,0.28)'; ctx.beginPath(); ctx.arc(x, y, r * 1.8, 0, 6.283); ctx.fill();
+      ctx.fillStyle = 'rgba(255,255,255,0.95)'; ctx.beginPath(); ctx.arc(x, y, r, 0, 6.283); ctx.fill();
+    }
   }
   function drawSpeedLines() {
     var ratio = clamp((speed - CFG.START_SPEED) / (CFG.MAX_SPEED - CFG.START_SPEED), 0, 1);
@@ -1261,6 +1477,7 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
       drawItem(it);
     }
     ctx.globalAlpha = 1;
+    drawSnow();
     drawSpeedLines();
     ctx.fillStyle = '#ffd24a';
     for (var j = 0; j < sparks.length; j++) {
@@ -1352,5 +1569,3 @@ button:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
   requestAnimationFrame(frame);
 })();
 </script>
-
-</body></html>
